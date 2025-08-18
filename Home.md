@@ -1,1 +1,11 @@
-Welcome to the LINKLE_Backend wiki!
+# LINKLE Wiki Home
+
+환영합니다!
+**LINKLE**은 지역 기반 소셜 네트워크 플랫폼으로 아래와 같이 다양한 기능을 통합한 풀스택 웹 애플리케이션입니다.
+
+- SNS
+- 채팅
+- 지도
+- 판매/결제
+- AI 음성 안내 기능
+
