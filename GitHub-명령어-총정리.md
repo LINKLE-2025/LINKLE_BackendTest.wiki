@@ -112,4 +112,6 @@
 | git stash drop <번호> | 특정 번호 삭제 | git stash drop 2 |
 | git stash pop | 최신 임시 저장 불러오기 + 삭제 |  |
 
+> 📌 문서 최신화 일자: 2025-08-19
+> 작성자: LINKLE
 
